@@ -8,7 +8,8 @@ I work mainly on data-driven modelling and forecasting, particularly for power m
 
 ## Highlighted repos
 
-- [**5C16 Deep Learning**](https://github.com/finn0connor/5C16-deep-learning): PyTorch coursework: feedforward and convolutional classifiers for CIFAR-10, and a real-time ×4 image super-resolution model.
+- [**Master's Research Project**](https://github.com/finn0connor/foc-masters-thesis): Adapting rare-event sensitivity analysis methods from engineering systems to identify the drivers of imbalance price spikes in the Irish electricity market (I-SEM), and to improve probabilistic forecasts of those spikes.
+- [**5C16 Deep Learning**](https://github.com/finn0connor/5C16-deep-learning): PyTorch deep learning coursework projects: feedforward and convolutional classifiers for CIFAR-10, and a real-time ×4 image super-resolution model.
 
 ## Tools
 
