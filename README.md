@@ -9,6 +9,7 @@ I work mainly on data-driven modelling and forecasting, particularly for power m
 ## Highlighted repos
 
 - [**Master's Research Project**](https://github.com/finn0connor/foc-masters-thesis): Adapting rare-event sensitivity analysis methods from engineering systems to identify the drivers of imbalance price spikes in the Irish electricity market (I-SEM), and to improve probabilistic forecasts of those spikes.
+- [**Day Ahead Price Forecasting Algorithm Development**](https://github.com/finn0connor/isem-da-forecasting-algos): Development of day-ahead price forecasting methods for the Irish electricity market (I-SEM), from LASSO and gradient-boosted trees to feed-forward networks and transformers. Every model is tested on one year of rolling forecasts made at the 10:15 D-1 decision point, using only data available before gate closure at 11:00 D-1.
 - [**5C16 Deep Learning**](https://github.com/finn0connor/5C16-deep-learning): PyTorch deep learning coursework projects: feedforward and convolutional classifiers for CIFAR-10, and a real-time ×4 image super-resolution model.
 
 ## Tools
