@@ -4,7 +4,7 @@ Integrated Master's (MAI) student in Mechanical & Manufacturing Engineering at T
 
 I work mainly on data-driven modelling and forecasting, particularly for power markets and energy systems, and on applying machine learning to engineering problems. My master's thesis looks at forecasting extreme imbalance prices in the Irish electricity market.
 
-**Portfolio:** [finn0connor.github.io](https://finn0connor.github.io/)
+**Portfolio: [finn0connor.github.io](https://finn0connor.github.io/)**
 
 ## Highlighted repos
 
