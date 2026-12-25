@@ -1,6 +1,6 @@
 # Finn O'Connor
 
-Integrated Master's (MAI) student in Mechanical & Manufacturing Engineering at Trinity College Dublin, with industry experience in energy trading at ElectroRoute.
+Integrated Master's (MAI) student in Mechanical & Manufacturing Engineering at Trinity College Dublin, with industry experience in energy trading.
 
 I work mainly on data-driven modelling and forecasting, particularly for power markets and energy systems, and on applying machine learning to engineering problems. My master's thesis looks at forecasting extreme imbalance prices in the Irish electricity market.
 
